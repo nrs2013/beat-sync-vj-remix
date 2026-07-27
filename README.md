@@ -14,7 +14,7 @@ quadrants, mirrored kaleidoscope, stripes, and nested frames.
 After publishing this repository, install the skill with:
 
 ```bash
-npx skills add <owner>/<repository> --skill beat-sync-vj-remix -g -y
+npx skills add nrs2013/beat-sync-vj-remix --skill beat-sync-vj-remix -g -y
 ```
 
 For a local checkout:
