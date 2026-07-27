@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.avi
+*.m4v
+*.mkv
+*.mov
+*.mp4
+*.webm
+render-work/
+segments/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beat Sync VJ Remix"
+  short_description: "Remix source clips into beat-synced VJ loops"
+  default_prompt: "Use $beat-sync-vj-remix to turn this source-video folder into a BPM-synced VJ loop with varied blends and motion."
