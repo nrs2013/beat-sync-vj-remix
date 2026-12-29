@@ -1,3 +1,5 @@
+> **旧版（控え・読むだけ）。今の正本は [nrs2013/codex-skills](https://github.com/nrs2013/codex-skills) の main（記憶は nrs2013/nomura-hokanko の枝 kioku）。ここを読んで仕事をしない。2026-12-29**
+
 # Beat Sync VJ Remix
 
 An Agent Skill that turns a folder of existing video loops into varied,
